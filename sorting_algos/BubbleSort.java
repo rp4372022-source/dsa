@@ -1,6 +1,8 @@
 package sorting_algos;
 
 public class BubbleSort {
+    // compares number and swap it if prev num is bigger
+    // repeats until arr is sorted
     public static void sort(int[] nums){
         if(nums == null) return;
 
