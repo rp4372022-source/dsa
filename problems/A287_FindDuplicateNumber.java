@@ -11,17 +11,15 @@ public class A287_FindDuplicateNumber {
     }
     //create new arr with size given arr+1
     // increast the count by 1 in new arr index while iterating through current index
-    // iterate again and if count > 1 then its duplicate return it
+    // while iterating if count > 1 then its duplicate return it
     public int findDuplicate1(int[] nums) {
         int count[]=new int[nums.length+1];
-        for(int i=0;i<nums.length;i++)
+        int ans = 0;
+        for(int i=0;i<nums.length;i++){
             count[nums[i]]++;
-        int ans=0;
-        for(int i=1;i<count.length;i++)
-        {
-            if(count[i]>1){
-            ans=i;
-            break;
+            if(count[nums[i]] > 1) {
+                ans = nums[i];
+                break;
             }
         }
         return ans;
